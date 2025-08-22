@@ -305,14 +305,14 @@ body {
     text-align: center;
 }
 
-camp-mgmt-subheading {
+.camp-mgmt-subheading {
   text-align: center;
   color: #7f8c8d;
   margin-bottom: 30px;
   font-size: 18px;
-  white-space: nowrap;
-  display: block;
-  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .camp-mgmt-content {
@@ -344,17 +344,23 @@ camp-mgmt-subheading {
     gap: 10px;
 }
 
-.camp-mgmt-feature-title img {
-    background-color: #6059C9;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #3498db;
-    font-size: 16px;
+.camp-mgmt-icon {
+  background-color: #6059C9;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* keeps icon size fixed */
 }
+
+.camp-mgmt-icon img {
+  width: 20px;   /* size of the actual icon inside */
+  height: 20px;
+  object-fit: contain;
+}
+
 
 .camp-mgmt-feature-desc {
     color: #7f8c8d;
